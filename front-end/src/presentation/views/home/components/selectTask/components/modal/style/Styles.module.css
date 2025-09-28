@@ -1,0 +1,42 @@
+.buttonAdd{
+    border: none;
+    border-radius: 14px;
+    padding: 0.8rem 1rem;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: #2563eb ;
+    cursor: pointer;
+    color: white;
+    box-shadow: 0 0 15px rgba(151, 151, 151, 0.5);
+    transition: 0.3s;
+    position: relative;
+    right: -90%;
+}
+.closeBtn{
+    width: 24px;
+    height: 24px;
+}
+.buttonAdd:hover{
+    transition: 0.3s;
+    background-color: #2157ca ;
+    box-shadow: 0 1px 20px  rgba(61, 61, 61, 0.5);
+}
+
+.containerOverlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content{
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    position: relative;
+    min-width: 300px;
+}

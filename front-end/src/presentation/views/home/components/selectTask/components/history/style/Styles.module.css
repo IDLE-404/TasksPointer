@@ -1,0 +1,49 @@
+
+.card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-family: sans-serif;
+    max-width: 350px;
+}
+
+.header {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #444;
+}
+
+.historyItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e7e7e7;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    color: black;
+}
+
+.itemLeft {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icon {
+    color: #4caf50;
+    font-size: 24px;
+}
+
+.itemText span {
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.itemText p {
+    margin: 0;
+    font-size: 0.9em;
+}

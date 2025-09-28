@@ -1,0 +1,104 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10rem;
+  
+}
+
+.formContainer {
+  padding: 2rem;
+  background-color: rgb(248, 248, 248);
+  border: 1px solid rgba(75, 74, 74, 0.226);
+  box-shadow: 0 0 15px rgba(104, 104, 104, 0.349);
+  border-radius: 10px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.logoBox {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.logoText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.logoText span {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.logoText p {
+  opacity: 0.6;
+  font-size: 14px;
+}
+
+.logo {
+  background-color: #2563eb;
+  color: white;
+  padding: 0.7rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 900;
+}
+
+.FormGroup {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+}
+
+.GroupInput {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+  background-color: white;
+}
+
+.GroupInput input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 14px;
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 0.8rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submitBtn:hover {
+  background: #1e4ecb;
+}
+
+.toggle{
+    display: flex;
+    justify-content: center;
+}
+.toggleBtn {
+    color: #2563eb;
+    border: none;
+    background-color: white;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 18px;
+}
